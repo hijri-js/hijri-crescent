@@ -6,29 +6,25 @@
       "month": "Jumada al-Akhirah",
       "year": "1448"
     },
-    "cachedAt": "2026-11-29T23:47:29.446Z",
+    "cachedAt": "2026-11-30T07:46:15.079Z",
     "source": "https://www.dar-alifta.org/en"
   },
   "SA": {
     "status": "error",
     "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year=",
-    "cachedAt": "2026-11-29T23:47:29.446Z",
+    "cachedAt": "2026-11-30T07:46:15.079Z",
     "source": "https://www.ummulqura.org.sa/"
   },
   "AE": {
     "status": "error",
     "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"Skip to main content\\nHome\\nOur services\\nShow submenu for Services\\nDigital participation\\nshow submenu for Digital participation\\nOpen data\\nShow submenu for open data\\nAbout us\\nShow submenu for About\\nArtificial Intelligence\\nAccessibility\\nGeneral Authority Of Islamic Affairs, Endowments & Zakat\\n\\nThis is a\"",
-    "cachedAt": "2026-11-29T23:47:29.446Z",
+    "cachedAt": "2026-11-30T07:46:15.079Z",
     "source": "https://www.awqaf.gov.ae/?lang=en"
   },
   "KW": {
-    "status": "success",
-    "data": {
-      "date": "20",
-      "month": "Jumada al Thaniyah",
-      "year": "1448"
-    },
-    "cachedAt": "2026-11-29T23:47:29.446Z",
+    "status": "error",
+    "error": "KW scraper failed: Error: getaddrinfo EAI_AGAIN www.awqaf.gov.kw",
+    "cachedAt": "2026-11-30T07:46:15.079Z",
     "source": "https://www.awqaf.gov.kw/en"
   },
   "JO": {
@@ -38,7 +34,7 @@
       "month": "جمادى الآخر",
       "year": "1448"
     },
-    "cachedAt": "2026-11-29T23:47:29.446Z",
+    "cachedAt": "2026-11-30T07:46:15.079Z",
     "source": "https://www.aliftaa.jo/Default"
   }
 }
