@@ -1,28 +1,28 @@
 {
-  "lastRunAt": "2026-11-30T07:45:33.616Z",
+  "lastRunAt": "2026-12-01T00:44:54.758Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-11-30T07:46:15.079Z"
+      "cachedAt": "2026-12-01T00:45:22.542Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-11-30T07:46:15.079Z",
+      "cachedAt": "2026-12-01T00:45:22.542Z",
       "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year="
     },
     "AE": {
       "status": "error",
-      "cachedAt": "2026-11-30T07:46:15.079Z",
+      "cachedAt": "2026-12-01T00:45:22.542Z",
       "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"Skip to main content\\nHome\\nOur services\\nShow submenu for Services\\nDigital participation\\nshow submenu for Digital participation\\nOpen data\\nShow submenu for open data\\nAbout us\\nShow submenu for About\\nArtificial Intelligence\\nAccessibility\\nGeneral Authority Of Islamic Affairs, Endowments & Zakat\\n\\nThis is a\""
     },
     "KW": {
-      "status": "error",
-      "cachedAt": "2026-11-30T07:46:15.079Z",
-      "error": "KW scraper failed: Error: getaddrinfo EAI_AGAIN www.awqaf.gov.kw"
+      "status": "success",
+      "cachedAt": "2026-12-01T00:45:22.542Z"
     },
     "JO": {
-      "status": "success",
-      "cachedAt": "2026-11-30T07:46:15.079Z"
+      "status": "error",
+      "cachedAt": "2026-12-01T00:45:22.542Z",
+      "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('#lblCurrentTime') to be visible\n"
     }
   }
 }
