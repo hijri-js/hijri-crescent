@@ -6,39 +6,35 @@
       "month": "Jumada al-Akhirah",
       "year": "1448"
     },
-    "cachedAt": "2026-12-02T14:56:48.319Z",
+    "cachedAt": "2026-12-02T21:14:22.588Z",
     "source": "https://www.dar-alifta.org/en"
   },
   "SA": {
     "status": "error",
     "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year=",
-    "cachedAt": "2026-12-02T14:56:48.319Z",
+    "cachedAt": "2026-12-02T21:14:22.588Z",
     "source": "https://www.ummulqura.org.sa/"
   },
   "AE": {
     "status": "error",
     "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"Skip to main content\\nHome\\nOur services\\nShow submenu for Services\\nDigital participation\\nshow submenu for Digital participation\\nOpen data\\nShow submenu for open data\\nAbout us\\nShow submenu for About\\nArtificial Intelligence\\nAccessibility\\nGeneral Authority Of Islamic Affairs, Endowments & Zakat\\n\\nThis is a\"",
-    "cachedAt": "2026-12-02T14:56:48.319Z",
+    "cachedAt": "2026-12-02T21:14:22.588Z",
     "source": "https://www.awqaf.gov.ae/?lang=en"
   },
   "KW": {
-    "status": "success",
-    "data": {
-      "date": "22",
-      "month": "Jumada al Thaniyah",
-      "year": "1448"
-    },
-    "cachedAt": "2026-12-02T14:56:48.319Z",
+    "status": "error",
+    "error": "KW scraper failed: AxiosError: timeout of 30000ms exceeded",
+    "cachedAt": "2026-12-02T21:14:22.588Z",
     "source": "https://www.awqaf.gov.kw/en"
   },
   "JO": {
     "status": "success",
     "data": {
-      "date": "22",
+      "date": "23",
       "month": "جمادى الآخر",
       "year": "1448"
     },
-    "cachedAt": "2026-12-02T14:56:48.319Z",
+    "cachedAt": "2026-12-02T21:14:22.588Z",
     "source": "https://www.aliftaa.jo/Default"
   }
 }
