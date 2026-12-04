@@ -1,27 +1,27 @@
 {
-  "lastRunAt": "2026-12-03T19:22:12.969Z",
+  "lastRunAt": "2026-12-04T00:49:39.522Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-12-03T19:22:52.336Z"
+      "cachedAt": "2026-12-04T00:50:09.671Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-12-03T19:22:52.337Z",
+      "cachedAt": "2026-12-04T00:50:09.671Z",
       "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year="
     },
     "AE": {
       "status": "error",
-      "cachedAt": "2026-12-03T19:22:52.337Z",
+      "cachedAt": "2026-12-04T00:50:09.671Z",
       "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"Skip to main content\\nHome\\nOur services\\nShow submenu for Services\\nDigital participation\\nshow submenu for Digital participation\\nOpen data\\nShow submenu for open data\\nAbout us\\nShow submenu for About\\nArtificial Intelligence\\nAccessibility\\nGeneral Authority Of Islamic Affairs, Endowments & Zakat\\n\\nThis is a\""
     },
     "KW": {
       "status": "success",
-      "cachedAt": "2026-12-03T19:22:52.337Z"
+      "cachedAt": "2026-12-04T00:50:09.671Z"
     },
     "JO": {
       "status": "success",
-      "cachedAt": "2026-12-03T19:22:52.337Z"
+      "cachedAt": "2026-12-04T00:50:09.671Z"
     }
   }
 }
