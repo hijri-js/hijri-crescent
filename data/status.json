@@ -1,27 +1,27 @@
 {
-  "lastRunAt": "2026-12-06T07:02:15.123Z",
+  "lastRunAt": "2026-12-06T19:43:45.276Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-12-06T07:02:44.611Z"
+      "cachedAt": "2026-12-06T19:44:12.802Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-12-06T07:02:44.611Z",
+      "cachedAt": "2026-12-06T19:44:12.802Z",
       "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year="
     },
     "AE": {
       "status": "error",
-      "cachedAt": "2026-12-06T07:02:44.611Z",
+      "cachedAt": "2026-12-06T19:44:12.802Z",
       "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"‌\\n‌\\n‌\\n\""
     },
     "KW": {
       "status": "success",
-      "cachedAt": "2026-12-06T07:02:44.611Z"
+      "cachedAt": "2026-12-06T19:44:12.802Z"
     },
     "JO": {
       "status": "success",
-      "cachedAt": "2026-12-06T07:02:44.611Z"
+      "cachedAt": "2026-12-06T19:44:12.802Z"
     }
   }
 }
