@@ -1,28 +1,28 @@
 {
-  "lastRunAt": "2026-12-08T22:53:04.114Z",
+  "lastRunAt": "2026-12-09T03:22:03.600Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-12-08T22:53:31.954Z"
+      "cachedAt": "2026-12-09T03:22:38.763Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-12-08T22:53:31.955Z",
+      "cachedAt": "2026-12-09T03:22:38.763Z",
       "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year="
     },
     "AE": {
       "status": "error",
-      "cachedAt": "2026-12-08T22:53:31.955Z",
+      "cachedAt": "2026-12-09T03:22:38.763Z",
       "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"Skip to main content\\nHome\\nOur services\\nShow submenu for Services\\nDigital participation\\nshow submenu for Digital participation\\nOpen data\\nShow submenu for open data\\nAbout us\\nShow submenu for About\\nArtificial Intelligence\\nAccessibility\\nGeneral Authority Of Islamic Affairs, Endowments & Zakat\\n\\nThis is a\""
     },
     "KW": {
       "status": "error",
-      "cachedAt": "2026-12-08T22:53:31.955Z",
+      "cachedAt": "2026-12-09T03:22:38.763Z",
       "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
     },
     "JO": {
       "status": "success",
-      "cachedAt": "2026-12-08T22:53:31.955Z"
+      "cachedAt": "2026-12-09T03:22:38.763Z"
     }
   }
 }
