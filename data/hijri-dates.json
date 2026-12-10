@@ -6,13 +6,13 @@
       "month": "Rajab",
       "year": "1448"
     },
-    "cachedAt": "2026-12-10T07:24:39.854Z",
+    "cachedAt": "2026-12-10T14:07:37.035Z",
     "source": "https://www.dar-alifta.org/en"
   },
   "SA": {
     "status": "error",
     "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year=",
-    "cachedAt": "2026-12-10T07:24:39.854Z",
+    "cachedAt": "2026-12-10T14:07:37.035Z",
     "source": "https://www.ummulqura.org.sa/"
   },
   "AE": {
@@ -22,19 +22,19 @@
       "month": "Rajab",
       "year": "1448"
     },
-    "cachedAt": "2026-12-10T07:24:39.854Z",
+    "cachedAt": "2026-12-10T14:07:37.035Z",
     "source": "https://www.awqaf.gov.ae/?lang=en"
   },
   "KW": {
     "status": "error",
     "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
-    "cachedAt": "2026-12-10T07:24:39.854Z",
+    "cachedAt": "2026-12-10T14:07:37.035Z",
     "source": "https://www.awqaf.gov.kw/en"
   },
   "JO": {
     "status": "error",
     "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n",
-    "cachedAt": "2026-12-10T07:24:39.854Z",
+    "cachedAt": "2026-12-10T14:07:37.035Z",
     "source": "https://www.aliftaa.jo/Default"
   }
 }
