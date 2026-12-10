@@ -2,39 +2,39 @@
   "EG": {
     "status": "success",
     "data": {
-      "date": "29",
-      "month": "Jumada al-Akhirah",
+      "date": "1",
+      "month": "Rajab",
       "year": "1448"
     },
-    "cachedAt": "2026-12-09T10:55:37.846Z",
+    "cachedAt": "2026-12-10T02:01:50.299Z",
     "source": "https://www.dar-alifta.org/en"
   },
   "SA": {
     "status": "error",
     "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year=",
-    "cachedAt": "2026-12-09T10:55:37.847Z",
+    "cachedAt": "2026-12-10T02:01:50.300Z",
     "source": "https://www.ummulqura.org.sa/"
   },
   "AE": {
-    "status": "error",
-    "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"Skip to main content\\nHome\\nOur services\\nShow submenu for Services\\nDigital participation\\nshow submenu for Digital participation\\nOpen data\\nShow submenu for open data\\nAbout us\\nShow submenu for About\\nArtificial Intelligence\\nAccessibility\\nGeneral Authority Of Islamic Affairs, Endowments & Zakat\\n\\nThis is a\"",
-    "cachedAt": "2026-12-09T10:55:37.847Z",
+    "status": "success",
+    "data": {
+      "date": "1",
+      "month": "Rajab",
+      "year": "1448"
+    },
+    "cachedAt": "2026-12-10T02:01:50.300Z",
     "source": "https://www.awqaf.gov.ae/?lang=en"
   },
   "KW": {
     "status": "error",
     "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
-    "cachedAt": "2026-12-09T10:55:37.847Z",
+    "cachedAt": "2026-12-10T02:01:50.300Z",
     "source": "https://www.awqaf.gov.kw/en"
   },
   "JO": {
-    "status": "success",
-    "data": {
-      "date": "29",
-      "month": "جمادى الآخر",
-      "year": "1448"
-    },
-    "cachedAt": "2026-12-09T10:55:37.847Z",
+    "status": "error",
+    "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n",
+    "cachedAt": "2026-12-10T02:01:50.300Z",
     "source": "https://www.aliftaa.jo/Default"
   }
 }
