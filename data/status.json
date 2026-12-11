@@ -1,27 +1,27 @@
 {
-  "lastRunAt": "2026-12-10T14:07:06.699Z",
+  "lastRunAt": "2026-12-11T05:02:52.541Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-12-10T14:07:37.035Z"
+      "cachedAt": "2026-12-11T05:03:24.395Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-12-10T14:07:37.035Z",
+      "cachedAt": "2026-12-11T05:03:24.395Z",
       "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year="
     },
     "AE": {
       "status": "success",
-      "cachedAt": "2026-12-10T14:07:37.035Z"
+      "cachedAt": "2026-12-11T05:03:24.395Z"
     },
     "KW": {
       "status": "error",
-      "cachedAt": "2026-12-10T14:07:37.035Z",
+      "cachedAt": "2026-12-11T05:03:24.395Z",
       "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
     },
     "JO": {
       "status": "error",
-      "cachedAt": "2026-12-10T14:07:37.035Z",
+      "cachedAt": "2026-12-11T05:03:24.395Z",
       "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n"
     }
   }
