@@ -1,27 +1,27 @@
 {
-  "lastRunAt": "2026-12-11T14:43:22.422Z",
+  "lastRunAt": "2026-12-12T04:53:56.648Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-12-11T14:43:54.159Z"
+      "cachedAt": "2026-12-12T04:54:28.929Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-12-11T14:43:54.160Z",
-      "error": "SA scraper failed: Error: Unexpected format from SA: date= month= year="
+      "cachedAt": "2026-12-12T04:54:28.930Z",
+      "error": "SA scraper failed: AxiosError: Request failed with status code 503"
     },
     "AE": {
       "status": "success",
-      "cachedAt": "2026-12-11T14:43:54.160Z"
+      "cachedAt": "2026-12-12T04:54:28.930Z"
     },
     "KW": {
       "status": "error",
-      "cachedAt": "2026-12-11T14:43:54.160Z",
+      "cachedAt": "2026-12-12T04:54:28.930Z",
       "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
     },
     "JO": {
       "status": "error",
-      "cachedAt": "2026-12-11T14:43:54.160Z",
+      "cachedAt": "2026-12-12T04:54:28.930Z",
       "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n"
     }
   }
