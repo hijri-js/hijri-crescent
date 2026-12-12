@@ -6,13 +6,13 @@
       "month": "Rajab",
       "year": "1448"
     },
-    "cachedAt": "2026-12-12T04:54:28.929Z",
+    "cachedAt": "2026-12-12T09:14:00.162Z",
     "source": "https://www.dar-alifta.org/en"
   },
   "SA": {
     "status": "error",
-    "error": "SA scraper failed: AxiosError: Request failed with status code 503",
-    "cachedAt": "2026-12-12T04:54:28.930Z",
+    "error": "SA scraper failed: AxiosError: Request failed with status code 404",
+    "cachedAt": "2026-12-12T09:14:00.162Z",
     "source": "https://www.ummulqura.org.sa/"
   },
   "AE": {
@@ -22,19 +22,19 @@
       "month": "Rajab",
       "year": "1448"
     },
-    "cachedAt": "2026-12-12T04:54:28.930Z",
+    "cachedAt": "2026-12-12T09:14:00.162Z",
     "source": "https://www.awqaf.gov.ae/?lang=en"
   },
   "KW": {
     "status": "error",
     "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca",
-    "cachedAt": "2026-12-12T04:54:28.930Z",
+    "cachedAt": "2026-12-12T09:14:00.162Z",
     "source": "https://www.awqaf.gov.kw/en"
   },
   "JO": {
     "status": "error",
     "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n",
-    "cachedAt": "2026-12-12T04:54:28.930Z",
+    "cachedAt": "2026-12-12T09:14:00.162Z",
     "source": "https://www.aliftaa.jo/Default"
   }
 }
