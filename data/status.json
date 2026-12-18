@@ -1,28 +1,28 @@
 {
-  "lastRunAt": "2026-12-18T04:56:52.535Z",
+  "lastRunAt": "2026-12-18T17:11:47.932Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-12-18T04:57:25.095Z"
+      "cachedAt": "2026-12-18T17:12:18.878Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-12-18T04:57:25.095Z",
+      "cachedAt": "2026-12-18T17:12:18.878Z",
       "error": "SA scraper failed: AxiosError: Request failed with status code 404"
     },
     "AE": {
       "status": "error",
-      "cachedAt": "2026-12-18T04:57:25.095Z",
-      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.awqaf.gov.ae/?lang=en\", waiting until \"load\"\n"
+      "cachedAt": "2026-12-18T17:12:18.879Z",
+      "error": "No Hijri date found on awqaf.gov.ae after 2 attempts. Sample: \"Skip to main content\\nHome\\nOur services\\nShow submenu for Services\\nDigital participation\\nshow submenu for Digital participation\\nOpen data\\nShow submenu for open data\\nAbout us\\nShow submenu for About\\nArtificial Intelligence\\nAccessibility\\nGeneral Authority Of Islamic Affairs, Endowments & Zakat\\n\\nThis is a\""
     },
     "KW": {
       "status": "error",
-      "cachedAt": "2026-12-18T04:57:25.095Z",
-      "error": "KW scraper failed: AxiosError: timeout of 30000ms exceeded"
+      "cachedAt": "2026-12-18T17:12:18.879Z",
+      "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
     },
     "JO": {
       "status": "error",
-      "cachedAt": "2026-12-18T04:57:25.095Z",
+      "cachedAt": "2026-12-18T17:12:18.879Z",
       "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n"
     }
   }
