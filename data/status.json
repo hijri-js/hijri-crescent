@@ -1,27 +1,27 @@
 {
-  "lastRunAt": "2026-12-20T04:38:45.914Z",
+  "lastRunAt": "2026-12-20T16:35:25.853Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2026-12-20T04:39:16.418Z"
+      "cachedAt": "2026-12-20T16:35:56.213Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2026-12-20T04:39:16.418Z",
+      "cachedAt": "2026-12-20T16:35:56.214Z",
       "error": "SA scraper failed: AxiosError: Request failed with status code 404"
     },
     "AE": {
       "status": "success",
-      "cachedAt": "2026-12-20T04:39:16.418Z"
+      "cachedAt": "2026-12-20T16:35:56.214Z"
     },
     "KW": {
       "status": "error",
-      "cachedAt": "2026-12-20T04:39:16.418Z",
-      "error": "KW scraper failed: Error: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca"
+      "cachedAt": "2026-12-20T16:35:56.214Z",
+      "error": "KW scraper failed: AxiosError: timeout of 30000ms exceeded"
     },
     "JO": {
       "status": "error",
-      "cachedAt": "2026-12-20T04:39:16.418Z",
+      "cachedAt": "2026-12-20T16:35:56.214Z",
       "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n"
     }
   }
