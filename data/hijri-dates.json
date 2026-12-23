@@ -6,35 +6,35 @@
       "month": "Rajab",
       "year": "1448"
     },
-    "cachedAt": "2026-12-22T22:49:17.233Z",
+    "cachedAt": "2026-12-23T05:43:13.581Z",
     "source": "https://www.dar-alifta.org/en"
   },
   "SA": {
     "status": "error",
     "error": "SA scraper failed: AxiosError: Request failed with status code 404",
-    "cachedAt": "2026-12-22T22:49:17.233Z",
+    "cachedAt": "2026-12-23T05:43:13.581Z",
     "source": "https://www.ummulqura.org.sa/"
   },
   "AE": {
     "status": "success",
     "data": {
-      "date": "13",
+      "date": "14",
       "month": "Rajab",
       "year": "1448"
     },
-    "cachedAt": "2026-12-22T22:49:17.233Z",
+    "cachedAt": "2026-12-23T05:43:13.581Z",
     "source": "https://www.awqaf.gov.ae/?lang=en"
   },
   "KW": {
     "status": "error",
     "error": "KW scraper failed: AxiosError: timeout of 30000ms exceeded",
-    "cachedAt": "2026-12-22T22:49:17.233Z",
+    "cachedAt": "2026-12-23T05:43:13.581Z",
     "source": "https://www.awqaf.gov.kw/en"
   },
   "JO": {
     "status": "error",
     "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n",
-    "cachedAt": "2026-12-22T22:49:17.233Z",
+    "cachedAt": "2026-12-23T05:43:13.581Z",
     "source": "https://www.aliftaa.jo/Default"
   }
 }
