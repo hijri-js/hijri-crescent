@@ -1,27 +1,27 @@
 {
-  "lastRunAt": "2027-01-01T19:17:04.970Z",
+  "lastRunAt": "2027-01-01T23:19:59.750Z",
   "countries": {
     "EG": {
       "status": "success",
-      "cachedAt": "2027-01-01T19:17:36.056Z"
+      "cachedAt": "2027-01-01T23:20:31.338Z"
     },
     "SA": {
       "status": "error",
-      "cachedAt": "2027-01-01T19:17:36.056Z",
+      "cachedAt": "2027-01-01T23:20:31.338Z",
       "error": "SA scraper failed: AxiosError: Request failed with status code 404"
     },
     "AE": {
       "status": "success",
-      "cachedAt": "2027-01-01T19:17:36.056Z"
+      "cachedAt": "2027-01-01T23:20:31.338Z"
     },
     "KW": {
       "status": "error",
-      "cachedAt": "2027-01-01T19:17:36.056Z",
+      "cachedAt": "2027-01-01T23:20:31.338Z",
       "error": "KW scraper failed: AxiosError: timeout of 30000ms exceeded"
     },
     "JO": {
       "status": "error",
-      "cachedAt": "2027-01-01T19:17:36.056Z",
+      "cachedAt": "2027-01-01T23:20:31.338Z",
       "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.aliftaa.jo/Default\", waiting until \"load\"\n"
     }
   }
